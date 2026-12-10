@@ -34,7 +34,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: ${{ env.UV_VERSION }}
           enable-cache: true
@@ -44,7 +44,7 @@ jobs:
       - name: Build ryjwt and the benchmark environment
         run: uv sync --group codspeed
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@60071d77f86077619d673f6a395f417af1758a17 # v5.5.0
+        uses: CodSpeedHQ/action@821a40cd6c80e3cfe387caf55668287addd808da # v5.5.0
         with:
           mode: simulation
           run: uv run --no-sync pytest benchmarks --codspeed
