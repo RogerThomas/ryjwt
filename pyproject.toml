@@ -106,14 +106,14 @@ dev = [
 docs = [
     "mkdocstrings==1.0.8",
     "mkdocstrings-python==2.0.11",
-    "ruff==0.17.6", # formats the API reference's signatures; the version dev's ruff is locked at
-    "zensical==0.1.3",
+    "ruff==0.17.7", # formats the API reference's signatures; the version dev's ruff is locked at
+    "zensical==0.1.6",
 ]
 # The raster icons rendered from assets/favicon.svg (assets/build_icons.py): `task icons`.
 icons = [
     "pillow==13.0.0",
     "rich==15.0.0",
-    "yeetr==2026.9.18",
+    "yeetr==2026.12.2.post1",
 ]
 
 [tool.ruff]
